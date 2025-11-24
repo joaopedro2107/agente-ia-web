@@ -1,3 +1,11 @@
+## 🔗 Link do Agente Online (Deploy)
+
+Acesse o agente de IA hospedado no Streamlit Cloud aqui:
+
+https://agente-ia-web-nupexk5mvvqgldvnsjvrrq.streamlit.app/
+
+
+
 # Agente de IA para Web — Tradução NL ↔ CPC
 
 Material entregue para a atividade: Agente que traduz entre **Linguagem Natural (português)** e **Cálculo Proposicional Clássico (CPC)**.
